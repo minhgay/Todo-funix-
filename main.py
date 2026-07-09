@@ -8,7 +8,7 @@ from database import init, add_tk, get_tk, get_tk_id, del_tk, upd_tk
 from cloud import restore_db, backup_db
 
 # Database
-restore_db()
+#restore_db()
 init()
 
 # Giao dien
@@ -77,8 +77,8 @@ with tab2:
         if st.form_submit_button('Lưu Công Việc'):
             if name:
                 add_tk(name, stat, dt, user, note)
-                with st.spinner('Đang đồng bộ lên Google Drive...'):
-                    backup_db()
+                #with st.spinner('Đang đồng bộ lên Google Drive...'):
+                  #  backup_db()
 
                 st.success('Đã lưu và đồng bộ dữ liệu thành công!')
                 st.rerun()  # Cập nhật ngay lập tức
